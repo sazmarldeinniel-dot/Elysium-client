@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "elysiumclient",
+  "version": "${version}",
+  "name": "Elysium Client",
+  "description": "Elysium Client - a pure red themed client HUD for Minecraft 1.21.11.",
+  "authors": ["Elysium"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.elysium.client.ElysiumClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
